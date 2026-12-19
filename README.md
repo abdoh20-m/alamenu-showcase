@@ -101,7 +101,7 @@
 
 | Active Orders Dashboard | Staff, Permissions & Branches | Menu Designer | Subscription Plans |
 | :---: | :---: | :---: | :---: |
-| ![Active Orders Dashboard](assets/screenshots/active-orders.png) | ![Staff, Permissions & Branches](assets/screenshots/staff-and-branches.png) | ![Menu Designer](assets/screenshots/menu-design.png) | ![Subscription Plans](assets/screenshots/subscription-plans.png) |
+| ![Active Orders Dashboard](assets/screenshots/en/active-orders.jpeg) | ![Staff, Permissions & Branches](assets/screenshots/staff-and-branches.png) | ![Menu Designer](assets/screenshots/menu-design.png) | ![Subscription Plans](assets/screenshots/subscription-plans.png) |
 
 ---
 
