@@ -111,7 +111,7 @@
 
 | لوحة الطلبيات النشطة | الموظفون والصلاحيات والفروع | تصميم القائمة والأقسام | الاشتراك والباقات |
 | :---: | :---: | :---: | :---: |
-| ![لوحة الطلبيات النشطة](assets/screenshots/active-orders.png) | ![الموظفون والصلاحيات والفروع](assets/screenshots/staff-and-branches.png) | ![تصميم القائمة والأقسام](assets/screenshots/menu-design.png) | ![الاشتراك والباقات](assets/screenshots/subscription-plans.png) |
+| ![لوحة الطلبيات النشطة](assets/screenshots/active-orders.png) | ![الموظفون والصلاحيات والفروع](assets/screenshots/staff-and-branches.jpeg) | ![تصميم القائمة والأقسام](assets/screenshots/menu-design.png) | ![الاشتراك والباقات](assets/screenshots/subscription-plans.png) |
 
 ---
 
