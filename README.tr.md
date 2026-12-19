@@ -101,7 +101,7 @@
 
 | Aktif Siparişler Paneli | Personel, Yetki ve Şubeler | Menü Tasarımcısı | Abonelik Planları |
 | :---: | :---: | :---: | :---: |
-| ![Aktif Siparişler Paneli](assets/screenshots/tr/active-orders.jpeg) | ![Personel, Yetki ve Şubeler](assets/screenshots/tr/staff-and-branches.jpeg) | ![Menü Tasarımcısı](assets/screenshots/tr/menu-design.jpeg) | ![Abonelik Planları](assets/screenshots/tr/subscription-plans.jpeg) |
+| ![Aktif Siparişler Paneli](assets/screenshots/tr/active-orders.jpeg) | ![Personel, Yetki ve Şubeler](assets/screenshots/tr/staff-and-branches.jpeg) | ![Menü Tasarımcısı](assets/screenshots/tr/menu-design.jpeg) | ![Menü](assets/screenshots/tr/subscription-plans.jpeg) |
 
 ---
 
