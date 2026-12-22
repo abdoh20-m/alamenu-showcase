@@ -99,7 +99,7 @@
 
 *(All screenshots are sanitized with no private credentials or personal emails.)*
 
-| Active Orders Dashboard | Staff, Permissions & Branches | Menu Designer | Subscription Plans |
+| Active Orders Dashboard | Staff, Permissions & Branches | Menu Designer | Menu |
 | :---: | :---: | :---: | :---: |
 | ![Active Orders Dashboard](assets/screenshots/en/active-orders.jpeg) | ![Staff, Permissions & Branches](assets/screenshots/en/staff-and-branches.jpeg) | ![Menu Designer](assets/screenshots/en/menu-design.jpeg) | ![Menu](assets/screenshots/en/subscription-plans.jpeg) |
 
