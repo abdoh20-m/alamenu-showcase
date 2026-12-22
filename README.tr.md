@@ -99,7 +99,7 @@
 
 *(Tüm ekran görüntüleri gizli bilgi veya kişisel e-posta içermeyecek şekilde düzenlenmiştir.)*
 
-| Aktif Siparişler Paneli | Personel, Yetki ve Şubeler | Menü Tasarımcısı | Abonelik Planları |
+| Aktif Siparişler Paneli | Personel, Yetki ve Şubeler | Menü Tasarımcısı | Menü |
 | :---: | :---: | :---: | :---: |
 | ![Aktif Siparişler Paneli](assets/screenshots/tr/active-orders.jpeg) | ![Personel, Yetki ve Şubeler](assets/screenshots/tr/staff-and-branches.jpeg) | ![Menü Tasarımcısı](assets/screenshots/tr/menu-design.jpeg) | ![Menü](assets/screenshots/tr/subscription-plans.jpeg) |
 
